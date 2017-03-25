@@ -1,6 +1,10 @@
 ## 20
 
-Represents a string being sent.
+Represents an ASCII string being sent.
+
+## 21
+
+Represents an ASCII string command being sent.
 
 ## 12
 
