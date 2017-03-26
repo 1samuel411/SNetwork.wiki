@@ -7,6 +7,9 @@ Represents an ASCII string being sent.
 ## 21
 Represents an ASCII string command being sent.
 
+## 4
+Represents an ASCII string command response.
+
 ## 12
 Represents generic bytes being sent.
 
