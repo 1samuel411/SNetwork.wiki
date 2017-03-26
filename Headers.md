@@ -2,31 +2,22 @@ Headers are the first 3 bytes sent in a Networked Message.
 
 # First Byte Headers
 ## 20
-
 Represents an ASCII string being sent.
 
-The first and second bytes of every message contains the header.
-
 ## 21
-
 Represents an ASCII string command being sent.
 
 ## 12
-
 Represents generic bytes being sent.
 
 ## 14
-
 Represents the user sync being sent. (List of NetworkPlayers)
 
 # Second Byte Headers
-
 ## -1 
-
 Sends a message to only the server
 
 ## -2
-
 Send a message to all clients
 
-##
+## -3
