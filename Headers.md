@@ -25,3 +25,7 @@ Send a message to server + client
 
 ##[userId]
 Send a message to a specific client
+
+
+#Custom Code
+Custom codes are used by you for any of your needs.
