@@ -1,3 +1,5 @@
+Headers are the first byte sent in a Networked Message.
+
 ## 20
 
 Represents an ASCII string being sent.
