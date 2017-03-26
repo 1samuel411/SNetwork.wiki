@@ -26,7 +26,7 @@ Send a message to all clients
 ## -3
 Send a message to server + client
 
-##[userId]
+## [userId]
 Send a message to a specific client
 
 
