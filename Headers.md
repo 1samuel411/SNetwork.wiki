@@ -1,23 +1,32 @@
-Headers are the first and second byte sent in a Networked Message.
+Headers are the first 3 bytes sent in a Networked Message.
 
-## 20 [0]
+#First Byte Headers
+## 20
 
 Represents an ASCII string being sent.
 
 The first and second bytes of every message contains the header.
 
-## 21 [0]
+## 21
 
 Represents an ASCII string command being sent.
 
-## 12 [0]
+## 12
 
 Represents generic bytes being sent.
 
-## 14 [0]
+## 14
 
 Represents the user sync being sent. (List of NetworkPlayers)
 
-## 0 [1]
+# Second Byte Headers
 
-Sends 
+## -1 
+
+Sends a message to only the server
+
+## -2
+
+Send a message to all clients
+
+##
