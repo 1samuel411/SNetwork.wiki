@@ -21,3 +21,7 @@ Sends a message to only the server
 Send a message to all clients
 
 ## -3
+Send a message to server + client
+
+##[userId]
+Send a message to a specific client
