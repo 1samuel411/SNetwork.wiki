@@ -16,6 +16,9 @@ Represents generic bytes being sent.
 ## 14
 Represents the user sync being sent. (List of NetworkPlayers)
 
+## 0
+Represents a custom message.
+
 # Second Byte Headers
 ## -1 
 Sends a message to only the server
