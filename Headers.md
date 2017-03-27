@@ -20,13 +20,13 @@ Represents the user sync being sent. (List of NetworkPlayers)
 Represents a custom message.
 
 # Second Byte Headers
-## -1 
+## 1 
 Sends a message to only the server
 
-## -2
+## 2
 Send a message to all clients
 
-## -3
+## 3
 Send a message to server + client
 
 ## [userId]
