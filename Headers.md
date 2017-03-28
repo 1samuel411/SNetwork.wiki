@@ -19,7 +19,7 @@ Represents the user sync being sent. (List of NetworkPlayers)
 ## 0
 Represents a custom message.
 
-# Second Byte Headers
+# Second Byte Send Headers
 ## 1 
 Sends a message to only the server
 
