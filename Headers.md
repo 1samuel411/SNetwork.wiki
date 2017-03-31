@@ -33,7 +33,7 @@ Send a message to all clients
 ## [userId]
 Send a message to a specific client
 
-# From Code
+# Third byte From Code
 
 ## 0
 Server
@@ -41,5 +41,5 @@ Server
 ## [userId]
 From the user with this id.
 
-# Custom Code
+# Fourth Custom Code
 Custom codes are used by you for any of your needs.
