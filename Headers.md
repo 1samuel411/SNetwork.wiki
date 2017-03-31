@@ -33,6 +33,13 @@ Send a message to all clients
 ## [userId]
 Send a message to a specific client
 
+# From Code
+
+## 0
+Server
+
+## [userId]
+From the user with this id.
 
 # Custom Code
 Custom codes are used by you for any of your needs.
