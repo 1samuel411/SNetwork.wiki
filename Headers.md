@@ -10,6 +10,12 @@ Represents an ASCII string command being sent.
 ## 4
 Represents an ASCII string command response.
 
+## 5
+Represents a invalid request
+
+## 6
+Represents a failure request
+
 ## 12
 Represents generic bytes being sent.
 
