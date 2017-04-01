@@ -1,6 +1,9 @@
 Headers are the first 3 bytes sent in a Networked Message.
 
 # First Byte Headers
+## 50
+Create an object
+
 ## 20
 Represents an ASCII string being sent.
 
