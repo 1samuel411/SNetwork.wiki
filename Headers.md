@@ -7,6 +7,9 @@ Represents an ASCII string being sent.
 ## 21
 Represents an ASCII string command being sent.
 
+## 9
+Represents an ID being sent.
+
 ## 4
 Represents an ASCII string command response.
 
