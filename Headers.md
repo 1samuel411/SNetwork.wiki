@@ -7,6 +7,9 @@ Create an object
 ## 40
 Change the scene
 
+## 41
+Receive a scene change
+
 ## 20
 Represents an ASCII string being sent.
 
