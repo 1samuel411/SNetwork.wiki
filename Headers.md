@@ -25,6 +25,9 @@ Represents generic bytes being sent.
 ## 9
 Represents an ID being sent.
 
+## 7
+Represents a request to set server data.
+
 ## 6
 Represents a failure request
 
