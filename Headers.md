@@ -4,44 +4,44 @@ Headers are the first 3 bytes sent in a Networked Message.
 ## 50
 Create an object
 
-## 40
-Change the scene
-
 ## 41
 Receive a scene change
 
-## 20
-Represents an ASCII string being sent.
+## 40
+Change the scene
 
 ## 21
 Represents an ASCII string command being sent.
 
-## 9
-Represents an ID being sent.
-
-## 4
-Represents an ASCII string command response.
-
-## 5
-Represents a invalid request
-
-## 6
-Represents a failure request
-
-## 12
-Represents generic bytes being sent.
+## 20
+Represents an ASCII string being sent.
 
 ## 14
 Represents the user sync being sent. (List of NetworkPlayers)
 
-## 0
-Represents a custom message.
+## 12
+Represents generic bytes being sent.
+
+## 9
+Represents an ID being sent.
+
+## 6
+Represents a failure request
+
+## 5
+Represents a invalid request
+
+## 4
+Represents an ASCII string command response.
+
+## 2
+Represents Server Data being received.
 
 ## 1
 Represents Server Data being sent.
 
-## 2
-Represents Server Data being received.
+## 0
+Represents a custom message.
 
 # Second Byte Send Headers
 
