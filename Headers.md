@@ -25,9 +25,6 @@ Represents generic bytes being sent.
 ## 9
 Represents an ID being sent.
 
-## 7
-Represents a request to set server data.
-
 ## 6
 Represents a failure request
 
@@ -41,7 +38,7 @@ Represents an ASCII string command response.
 Represents a data set for a specific user.
 
 ## 2
-Represents Server Data being received.
+Represents a request to set server data.
 
 ## 1
 Represents Server Data being sent.
