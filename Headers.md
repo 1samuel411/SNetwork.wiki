@@ -37,6 +37,12 @@ Represents the user sync being sent. (List of NetworkPlayers)
 ## 0
 Represents a custom message.
 
+## 1
+Represents Server Data being sent.
+
+## 2
+Represents Server Data being received.
+
 # Second Byte Send Headers
 
 ## 2
