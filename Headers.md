@@ -34,6 +34,9 @@ Represents a invalid request
 ## 4
 Represents an ASCII string command response.
 
+## 3
+Represents a data set for a specific user.
+
 ## 2
 Represents Server Data being received.
 
