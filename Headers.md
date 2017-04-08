@@ -51,6 +51,9 @@ Represents a custom message.
 ### 2
 Send a message to all clients
 
+## 1
+Send a message to the master client
+
 ### [userId]
 Send a message to a specific client
 
