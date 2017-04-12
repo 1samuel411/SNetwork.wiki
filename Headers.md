@@ -1,4 +1,4 @@
-Headers are the first 3 bytes sent in a Networked Message.
+Headers are the first 4 bytes sent in a Networked Message.
 
 # First Byte Headers
 ### 50
