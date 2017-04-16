@@ -1,6 +1,12 @@
 Headers are the first 4 bytes sent in a Networked Message.
 
 # First Byte Headers
+### 52
+Sends all Networked Objects
+
+### 51
+Destroy an Object
+
 ### 50
 Create an object
 
